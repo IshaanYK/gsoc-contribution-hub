@@ -8,4 +8,5 @@ Each entry below was hunted from live unclaimed GSoC issues, patched locally, ve
 
 | Date | Organization / Repo | Issue | Status | Review Dossier | Action |
 |---|---|---|---|---|---|
+| 2026-11-30 | `networkx/networkx` | [#9055 jaccard_coefficient returns no scores for an ](https://github.com/networkx/networkx/issues/9055) | **Ready for Review (Tests Passed)** | [Dossier](dossiers/2026-11-30_networkx_networkx_issue_9055.md) | [Open PR](https://github.com/networkx/networkx/compare/main...IshaanYK:gsoc/fix-9055-jaccard-coefficient-returns-no-score?expand=1) |
 | 2026-11-30 | `networkx/networkx` | [#6475 Implementation of Knotty Centrality measure](https://github.com/networkx/networkx/issues/6475) | **Ready for Review (Tests Passed)** | [Dossier](dossiers/2026-11-30_networkx_networkx_issue_6475.md) | [Open PR](https://github.com/networkx/networkx/compare/main...IshaanYK:gsoc/fix-6475-implementation-of-knotty-centrality?expand=1) |
