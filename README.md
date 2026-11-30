@@ -1,2 +1,11 @@
-# gsoc-contribution-hub
-Automated GSoC Open-Source Contribution Hub: daily issue hunting, local pytest-verified patches, and PR review dossiers.
+# GSoC Open-Source Contribution Hub
+
+Automated daily open-source engineering workspace for **IshaanYK** targeting Google Summer of Code organizations.
+
+Each entry below was hunted from live unclaimed GSoC issues, patched locally, verified with `pytest`, and pushed to a review branch.
+
+## Contribution Queue & History
+
+| Date | Organization / Repo | Issue | Status | Review Dossier | Action |
+|---|---|---|---|---|---|
+| 2026-11-30 | `networkx/networkx` | [#6475 Implementation of Knotty Centrality measure](https://github.com/networkx/networkx/issues/6475) | **Ready for Review (Tests Passed)** | [Dossier](dossiers/2026-11-30_networkx_networkx_issue_6475.md) | [Open PR](https://github.com/networkx/networkx/compare/main...IshaanYK:gsoc/fix-6475-implementation-of-knotty-centrality?expand=1) |
