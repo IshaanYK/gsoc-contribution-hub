@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-01",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 31457,
+    "title": "ordinals: `>=` not supported on OmegaPower",
+    "issue_url": "https://github.com/sympy/sympy/issues/31457",
+    "branch": "gsoc/fix-31457-ordinals-not-supported-on-omegapower",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-31457-ordinals-not-supported-on-omegapower?expand=1",
+    "dossier_file": "dossiers/2026-12-01_sympy_sympy_issue_31457.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-11-30",
     "repo": "networkx/networkx",
     "org": "NumFOCUS (GSoC)",
