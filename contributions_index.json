@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-02",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 31470,
+    "title": "vector_integrate: flux orientation ignores the order of the parameters when bounds depend on each other",
+    "issue_url": "https://github.com/sympy/sympy/issues/31470",
+    "branch": "gsoc/fix-31470-vector-integrate-flux-orientation-ig",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-31470-vector-integrate-flux-orientation-ig?expand=1",
+    "dossier_file": "dossiers/2026-12-02_sympy_sympy_issue_31470.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-01",
     "repo": "sympy/sympy",
     "org": "SymPy (GSoC)",
