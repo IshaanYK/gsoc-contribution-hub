@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-03",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 31086,
+    "title": "Should finite `Ordinal`s evaluate as equal to `int`s and `Integer`s?",
+    "issue_url": "https://github.com/sympy/sympy/issues/31086",
+    "branch": "gsoc/fix-31086-should-finite-ordinal-s-evaluate-as",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-31086-should-finite-ordinal-s-evaluate-as?expand=1",
+    "dossier_file": "dossiers/2026-12-03_sympy_sympy_issue_31086.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-02",
     "repo": "sympy/sympy",
     "org": "SymPy (GSoC)",
