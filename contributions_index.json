@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-04",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 12613,
+    "title": "[feature] add option for Polygon arbitrary_point to parameterize by segment position instead of total length",
+    "issue_url": "https://github.com/sympy/sympy/issues/12613",
+    "branch": "gsoc/fix-12613-feature-add-option-for-polygon-arbit",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-12613-feature-add-option-for-polygon-arbit?expand=1",
+    "dossier_file": "dossiers/2026-12-04_sympy_sympy_issue_12613.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-03",
     "repo": "sympy/sympy",
     "org": "SymPy (GSoC)",
