@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-08",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 25347,
+    "title": "Printing Improvement: Is it possible to print an expression in specific order of a variable.",
+    "issue_url": "https://github.com/sympy/sympy/issues/25347",
+    "branch": "gsoc/fix-25347-printing-improvement-is-it-possible",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-25347-printing-improvement-is-it-possible?expand=1",
+    "dossier_file": "dossiers/2026-12-08_sympy_sympy_issue_25347.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-04",
     "repo": "sympy/sympy",
     "org": "SymPy (GSoC)",
