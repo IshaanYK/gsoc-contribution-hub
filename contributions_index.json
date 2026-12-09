@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-09",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 24025,
+    "title": "Integral hangs in heurisch due to iter_monomials",
+    "issue_url": "https://github.com/sympy/sympy/issues/24025",
+    "branch": "gsoc/fix-24025-integral-hangs-in-heurisch-due-to-it",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-24025-integral-hangs-in-heurisch-due-to-it?expand=1",
+    "dossier_file": "dossiers/2026-12-09_sympy_sympy_issue_24025.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-08",
     "repo": "sympy/sympy",
     "org": "SymPy (GSoC)",
