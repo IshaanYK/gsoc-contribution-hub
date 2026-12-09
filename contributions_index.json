@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-10",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 13961,
+    "title": "nonlinsolve returns duplicate solution",
+    "issue_url": "https://github.com/sympy/sympy/issues/13961",
+    "branch": "gsoc/fix-13961-nonlinsolve-returns-duplicate-soluti",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-13961-nonlinsolve-returns-duplicate-soluti?expand=1",
+    "dossier_file": "dossiers/2026-12-10_sympy_sympy_issue_13961.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-09",
     "repo": "sympy/sympy",
     "org": "SymPy (GSoC)",
