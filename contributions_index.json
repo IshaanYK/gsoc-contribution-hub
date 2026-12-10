@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-11",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 8249,
+    "title": "Add docstrings to SingleDiscretePSpace's methods",
+    "issue_url": "https://github.com/sympy/sympy/issues/8249",
+    "branch": "gsoc/fix-8249-add-docstrings-to-singlediscretepspa",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-8249-add-docstrings-to-singlediscretepspa?expand=1",
+    "dossier_file": "dossiers/2026-12-11_sympy_sympy_issue_8249.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-10",
     "repo": "sympy/sympy",
     "org": "SymPy (GSoC)",
