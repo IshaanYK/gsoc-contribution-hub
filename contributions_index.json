@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-12",
+    "repo": "pytest-dev/pytest",
+    "org": "Pytest / Python Testing (PSF)",
+    "number": 15595,
+    "title": "Subtests misbehaving on skip",
+    "issue_url": "https://github.com/pytest-dev/pytest/issues/15595",
+    "branch": "gsoc/fix-15595-subtests-misbehaving-on-skip",
+    "fork_full": "IshaanYK/pytest",
+    "compare_url": "https://github.com/pytest-dev/pytest/compare/main...IshaanYK:gsoc/fix-15595-subtests-misbehaving-on-skip?expand=1",
+    "dossier_file": "dossiers/2026-12-12_pytest-dev_pytest_issue_15595.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-11",
     "repo": "sympy/sympy",
     "org": "SymPy (GSoC)",
