@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-13",
+    "repo": "pytest-dev/pytest",
+    "org": "Pytest / Python Testing (PSF)",
+    "number": 3638,
+    "title": "Full diff thinks unittest.mock.ANY fails equality check in assertions",
+    "issue_url": "https://github.com/pytest-dev/pytest/issues/3638",
+    "branch": "gsoc/fix-3638-full-diff-thinks-unittest-mock-any-f",
+    "fork_full": "IshaanYK/pytest",
+    "compare_url": "https://github.com/pytest-dev/pytest/compare/main...IshaanYK:gsoc/fix-3638-full-diff-thinks-unittest-mock-any-f?expand=1",
+    "dossier_file": "dossiers/2026-12-13_pytest-dev_pytest_issue_3638.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-12",
     "repo": "pytest-dev/pytest",
     "org": "Pytest / Python Testing (PSF)",
