@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-14",
+    "repo": "pallets/flask",
+    "org": "Pallets / Flask (PSF GSoC)",
+    "number": 6195,
+    "title": "Default `SESSION_COOKIE_SAMESITE` to `\"Lax\"`",
+    "issue_url": "https://github.com/pallets/flask/issues/6195",
+    "branch": "gsoc/fix-6195-default-session-cookie-samesite-to-l",
+    "fork_full": "IshaanYK/flask",
+    "compare_url": "https://github.com/pallets/flask/compare/main...IshaanYK:gsoc/fix-6195-default-session-cookie-samesite-to-l?expand=1",
+    "dossier_file": "dossiers/2026-12-14_pallets_flask_issue_6195.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-13",
     "repo": "pytest-dev/pytest",
     "org": "Pytest / Python Testing (PSF)",
