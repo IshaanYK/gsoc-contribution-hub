@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-15",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 31791,
+    "title": "ask() returns False for 0x0 ZeroMatrix/OneMatrix despite det = 1 and inverse existing",
+    "issue_url": "https://github.com/sympy/sympy/issues/31791",
+    "branch": "gsoc/fix-31791-ask-returns-false-for-0x0-zeromatrix",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-31791-ask-returns-false-for-0x0-zeromatrix?expand=1",
+    "dossier_file": "dossiers/2026-12-15_sympy_sympy_issue_31791.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-14",
     "repo": "pallets/flask",
     "org": "Pallets / Flask (PSF GSoC)",
