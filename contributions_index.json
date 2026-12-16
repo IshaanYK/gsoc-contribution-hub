@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-16",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 28617,
+    "title": "Gradient of matrix not containing deriving variable is not evaluated",
+    "issue_url": "https://github.com/sympy/sympy/issues/28617",
+    "branch": "gsoc/fix-28617-gradient-of-matrix-not-containing-de",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-28617-gradient-of-matrix-not-containing-de?expand=1",
+    "dossier_file": "dossiers/2026-12-16_sympy_sympy_issue_28617.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-15",
     "repo": "sympy/sympy",
     "org": "SymPy (GSoC)",
