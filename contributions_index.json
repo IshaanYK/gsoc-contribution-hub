@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-17",
+    "repo": "pytest-dev/pytest",
+    "org": "Pytest / Python Testing (PSF)",
+    "number": 7327,
+    "title": "[RFC] Explicit mechanism for supporting xfail and skip in [third-party] plugins",
+    "issue_url": "https://github.com/pytest-dev/pytest/issues/7327",
+    "branch": "gsoc/fix-7327-rfc-explicit-mechanism-for-supportin",
+    "fork_full": "IshaanYK/pytest",
+    "compare_url": "https://github.com/pytest-dev/pytest/compare/main...IshaanYK:gsoc/fix-7327-rfc-explicit-mechanism-for-supportin?expand=1",
+    "dossier_file": "dossiers/2026-12-17_pytest-dev_pytest_issue_7327.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-16",
     "repo": "sympy/sympy",
     "org": "SymPy (GSoC)",
