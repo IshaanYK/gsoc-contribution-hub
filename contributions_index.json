@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-18",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 29125,
+    "title": "primepi algorithm",
+    "issue_url": "https://github.com/sympy/sympy/issues/29125",
+    "branch": "gsoc/fix-29125-primepi-algorithm",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-29125-primepi-algorithm?expand=1",
+    "dossier_file": "dossiers/2026-12-18_sympy_sympy_issue_29125.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-17",
     "repo": "pytest-dev/pytest",
     "org": "Pytest / Python Testing (PSF)",
