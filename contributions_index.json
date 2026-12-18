@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-18",
+    "repo": "pylint-dev/pylint",
+    "org": "Python Software Foundation (GSoC)",
+    "number": 7452,
+    "title": "False positive `import-self` when attempting relative import of misspelled submodule name in a package.",
+    "issue_url": "https://github.com/pylint-dev/pylint/issues/7452",
+    "branch": "gsoc/fix-7452-false-positive-import-self-when-atte",
+    "fork_full": "IshaanYK/pylint",
+    "compare_url": "https://github.com/pylint-dev/pylint/compare/main...IshaanYK:gsoc/fix-7452-false-positive-import-self-when-atte?expand=1",
+    "dossier_file": "dossiers/2026-12-18_pylint-dev_pylint_issue_7452.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
+    "date": "2026-12-18",
     "repo": "sympy/sympy",
     "org": "SymPy (GSoC)",
     "number": 29125,
