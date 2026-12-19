@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-19",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 31855,
+    "title": "We should discourage use of the new assumption system",
+    "issue_url": "https://github.com/sympy/sympy/issues/31855",
+    "branch": "gsoc/fix-31855-we-should-discourage-use-of-the-new",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-31855-we-should-discourage-use-of-the-new?expand=1",
+    "dossier_file": "dossiers/2026-12-19_sympy_sympy_issue_31855.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
+    "date": "2026-12-19",
     "repo": "deepset-ai/haystack",
     "org": "AI / NLP Open Source",
     "number": 14264,
