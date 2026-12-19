@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-19",
+    "repo": "deepset-ai/haystack",
+    "org": "AI / NLP Open Source",
+    "number": 14264,
+    "title": "Add AnySearch search, discovery, batch search, and extraction",
+    "issue_url": "https://github.com/deepset-ai/haystack/issues/14264",
+    "branch": "gsoc/fix-14264-add-anysearch-search-discovery-batch",
+    "fork_full": "IshaanYK/haystack",
+    "compare_url": "https://github.com/deepset-ai/haystack/compare/main...IshaanYK:gsoc/fix-14264-add-anysearch-search-discovery-batch?expand=1",
+    "dossier_file": "dossiers/2026-12-19_deepset-ai_haystack_issue_14264.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-18",
     "repo": "pylint-dev/pylint",
     "org": "Python Software Foundation (GSoC)",
