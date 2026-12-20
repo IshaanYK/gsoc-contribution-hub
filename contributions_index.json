@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-20",
+    "repo": "pytest-dev/pytest",
+    "org": "Pytest / Python Testing (PSF)",
+    "number": 13001,
+    "title": "`pytest.xfail` and `pytest.skip` as context managers",
+    "issue_url": "https://github.com/pytest-dev/pytest/issues/13001",
+    "branch": "gsoc/fix-13001-pytest-xfail-and-pytest-skip-as-cont",
+    "fork_full": "IshaanYK/pytest",
+    "compare_url": "https://github.com/pytest-dev/pytest/compare/main...IshaanYK:gsoc/fix-13001-pytest-xfail-and-pytest-skip-as-cont?expand=1",
+    "dossier_file": "dossiers/2026-12-20_pytest-dev_pytest_issue_13001.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
+    "date": "2026-12-20",
     "repo": "deepset-ai/haystack",
     "org": "AI / NLP Open Source",
     "number": 14350,
