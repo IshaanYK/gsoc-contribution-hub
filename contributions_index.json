@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-20",
+    "repo": "deepset-ai/haystack",
+    "org": "AI / NLP Open Source",
+    "number": 14350,
+    "title": "filters: an ordering comparison against a list or dict valued field leaks a raw TypeError instead of raising FilterError, because _prepare_ordering_comparison only rejects a list filter value",
+    "issue_url": "https://github.com/deepset-ai/haystack/issues/14350",
+    "branch": "gsoc/fix-14350-filters-an-ordering-comparison-again",
+    "fork_full": "IshaanYK/haystack",
+    "compare_url": "https://github.com/deepset-ai/haystack/compare/main...IshaanYK:gsoc/fix-14350-filters-an-ordering-comparison-again?expand=1",
+    "dossier_file": "dossiers/2026-12-20_deepset-ai_haystack_issue_14350.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-19",
     "repo": "sympy/sympy",
     "org": "SymPy (GSoC)",
