@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-22",
+    "repo": "deepset-ai/haystack",
+    "org": "AI / NLP Open Source",
+    "number": 14401,
+    "title": "ConfirmationHook on a coordinator Agent does not ask about tool calls made by a sub-agent behind AgentTool",
+    "issue_url": "https://github.com/deepset-ai/haystack/issues/14401",
+    "branch": "gsoc/fix-14401-confirmationhook-on-a-coordinator-ag",
+    "fork_full": "IshaanYK/haystack",
+    "compare_url": "https://github.com/deepset-ai/haystack/compare/main...IshaanYK:gsoc/fix-14401-confirmationhook-on-a-coordinator-ag?expand=1",
+    "dossier_file": "dossiers/2026-12-22_deepset-ai_haystack_issue_14401.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-21",
     "repo": "pytest-dev/pytest",
     "org": "Pytest / Python Testing (PSF)",
