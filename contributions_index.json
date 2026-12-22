@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-22",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 30222,
+    "title": "Make `satask` handle more cases",
+    "issue_url": "https://github.com/sympy/sympy/issues/30222",
+    "branch": "gsoc/fix-30222-make-satask-handle-more-cases",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-30222-make-satask-handle-more-cases?expand=1",
+    "dossier_file": "dossiers/2026-12-22_sympy_sympy_issue_30222.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
+    "date": "2026-12-22",
     "repo": "pytest-dev/pytest",
     "org": "Pytest / Python Testing (PSF)",
     "number": 15686,
