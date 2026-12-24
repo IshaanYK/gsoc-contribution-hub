@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-24",
+    "repo": "pytest-dev/pytest",
+    "org": "Pytest / Python Testing (PSF)",
+    "number": 13960,
+    "title": "Allow junit_suite_name to be set on any grouping of tests and in a nested manner",
+    "issue_url": "https://github.com/pytest-dev/pytest/issues/13960",
+    "branch": "gsoc/fix-13960-allow-junit-suite-name-to-be-set-on",
+    "fork_full": "IshaanYK/pytest",
+    "compare_url": "https://github.com/pytest-dev/pytest/compare/main...IshaanYK:gsoc/fix-13960-allow-junit-suite-name-to-be-set-on?expand=1",
+    "dossier_file": "dossiers/2026-12-24_pytest-dev_pytest_issue_13960.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
+    "date": "2026-12-24",
     "repo": "deepset-ai/haystack",
     "org": "AI / NLP Open Source",
     "number": 14458,
