@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-24",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 15824,
+    "title": "Fortran printer: Multiple lines",
+    "issue_url": "https://github.com/sympy/sympy/issues/15824",
+    "branch": "gsoc/fix-15824-fortran-printer-multiple-lines",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-15824-fortran-printer-multiple-lines?expand=1",
+    "dossier_file": "dossiers/2026-12-24_sympy_sympy_issue_15824.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
+    "date": "2026-12-24",
     "repo": "pytest-dev/pytest",
     "org": "Pytest / Python Testing (PSF)",
     "number": 13960,
