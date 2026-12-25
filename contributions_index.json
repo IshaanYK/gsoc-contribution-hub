@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-25",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 27087,
+    "title": "Q.positive and Q.negative are not symmetric",
+    "issue_url": "https://github.com/sympy/sympy/issues/27087",
+    "branch": "gsoc/fix-27087-q-positive-and-q-negative-are-not-sy",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-27087-q-positive-and-q-negative-are-not-sy?expand=1",
+    "dossier_file": "dossiers/2026-12-25_sympy_sympy_issue_27087.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-24",
     "repo": "sympy/sympy",
     "org": "SymPy (GSoC)",
