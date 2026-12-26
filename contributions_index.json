@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-26",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 31983,
+    "title": "SDM.vstack allows silently changing source matrix, even if source is immutable",
+    "issue_url": "https://github.com/sympy/sympy/issues/31983",
+    "branch": "gsoc/fix-31983-sdm-vstack-allows-silently-changing",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-31983-sdm-vstack-allows-silently-changing?expand=1",
+    "dossier_file": "dossiers/2026-12-26_sympy_sympy_issue_31983.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-25",
     "repo": "sympy/sympy",
     "org": "SymPy (GSoC)",
