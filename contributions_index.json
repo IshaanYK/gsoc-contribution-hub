@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-28",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 23865,
+    "title": "solve with real and imaginary parts gives wrong solution",
+    "issue_url": "https://github.com/sympy/sympy/issues/23865",
+    "branch": "gsoc/fix-23865-solve-with-real-and-imaginary-parts",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-23865-solve-with-real-and-imaginary-parts?expand=1",
+    "dossier_file": "dossiers/2026-12-28_sympy_sympy_issue_23865.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-26",
     "repo": "deepset-ai/haystack",
     "org": "AI / NLP Open Source",
