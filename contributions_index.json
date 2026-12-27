@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-28",
+    "repo": "networkx/networkx",
+    "org": "NumFOCUS (GSoC)",
+    "number": 9181,
+    "title": "join_trees ignores first_label when the input list is empty",
+    "issue_url": "https://github.com/networkx/networkx/issues/9181",
+    "branch": "gsoc/fix-9181-join-trees-ignores-first-label-when",
+    "fork_full": "IshaanYK/networkx",
+    "compare_url": "https://github.com/networkx/networkx/compare/main...IshaanYK:gsoc/fix-9181-join-trees-ignores-first-label-when?expand=1",
+    "dossier_file": "dossiers/2026-12-28_networkx_networkx_issue_9181.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
+    "date": "2026-12-28",
     "repo": "sympy/sympy",
     "org": "SymPy (GSoC)",
     "number": 23865,
