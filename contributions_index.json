@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-28",
+    "repo": "pytest-dev/pytest",
+    "org": "Pytest / Python Testing (PSF)",
+    "number": 6678,
+    "title": "Pytest using matplotlib finding numpy in local Win10 env when run in WSL environment. ",
+    "issue_url": "https://github.com/pytest-dev/pytest/issues/6678",
+    "branch": "gsoc/fix-6678-pytest-using-matplotlib-finding-nump",
+    "fork_full": "IshaanYK/pytest",
+    "compare_url": "https://github.com/pytest-dev/pytest/compare/main...IshaanYK:gsoc/fix-6678-pytest-using-matplotlib-finding-nump?expand=1",
+    "dossier_file": "dossiers/2026-12-28_pytest-dev_pytest_issue_6678.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
+    "date": "2026-12-28",
     "repo": "networkx/networkx",
     "org": "NumFOCUS (GSoC)",
     "number": 9181,
