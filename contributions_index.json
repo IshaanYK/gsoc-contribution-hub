@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-29",
+    "repo": "pytest-dev/pytest",
+    "org": "Pytest / Python Testing (PSF)",
+    "number": 6451,
+    "title": "[docs] The difference between `--pyargs pkg.testing` vs. `testpaths = pkg/testing/`",
+    "issue_url": "https://github.com/pytest-dev/pytest/issues/6451",
+    "branch": "gsoc/fix-6451-docs-the-difference-between-pyargs-p",
+    "fork_full": "IshaanYK/pytest",
+    "compare_url": "https://github.com/pytest-dev/pytest/compare/main...IshaanYK:gsoc/fix-6451-docs-the-difference-between-pyargs-p?expand=1",
+    "dossier_file": "dossiers/2026-12-29_pytest-dev_pytest_issue_6451.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
+    "date": "2026-12-29",
     "repo": "networkx/networkx",
     "org": "NumFOCUS (GSoC)",
     "number": 8220,
