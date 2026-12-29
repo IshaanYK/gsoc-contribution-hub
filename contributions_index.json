@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-29",
+    "repo": "networkx/networkx",
+    "org": "NumFOCUS (GSoC)",
+    "number": 8220,
+    "title": "ENH: `tree`: move `tree_broadcast_center` and `tree_broadcast_time` to `nx.tree`",
+    "issue_url": "https://github.com/networkx/networkx/issues/8220",
+    "branch": "gsoc/fix-8220-enh-tree-move-tree-broadcast-center",
+    "fork_full": "IshaanYK/networkx",
+    "compare_url": "https://github.com/networkx/networkx/compare/main...IshaanYK:gsoc/fix-8220-enh-tree-move-tree-broadcast-center?expand=1",
+    "dossier_file": "dossiers/2026-12-29_networkx_networkx_issue_8220.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-28",
     "repo": "pytest-dev/pytest",
     "org": "Pytest / Python Testing (PSF)",
