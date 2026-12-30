@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-30",
+    "repo": "networkx/networkx",
+    "org": "NumFOCUS (GSoC)",
+    "number": 8575,
+    "title": "Review the threshold graph tools in NetworkX",
+    "issue_url": "https://github.com/networkx/networkx/issues/8575",
+    "branch": "gsoc/fix-8575-review-the-threshold-graph-tools-in",
+    "fork_full": "IshaanYK/networkx",
+    "compare_url": "https://github.com/networkx/networkx/compare/main...IshaanYK:gsoc/fix-8575-review-the-threshold-graph-tools-in?expand=1",
+    "dossier_file": "dossiers/2026-12-30_networkx_networkx_issue_8575.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
+    "date": "2026-12-30",
     "repo": "deepset-ai/haystack",
     "org": "AI / NLP Open Source",
     "number": 14474,
