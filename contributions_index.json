@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-31",
+    "repo": "deepset-ai/haystack",
+    "org": "AI / NLP Open Source",
+    "number": 14543,
+    "title": "[Bug] Agent includes an unregistered tool in tool_call_counts after lookup fails",
+    "issue_url": "https://github.com/deepset-ai/haystack/issues/14543",
+    "branch": "gsoc/fix-14543-bug-agent-includes-an-unregistered-t",
+    "fork_full": "IshaanYK/haystack",
+    "compare_url": "https://github.com/deepset-ai/haystack/compare/main...IshaanYK:gsoc/fix-14543-bug-agent-includes-an-unregistered-t?expand=1",
+    "dossier_file": "dossiers/2026-12-31_deepset-ai_haystack_issue_14543.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
+    "date": "2026-12-31",
     "repo": "networkx/networkx",
     "org": "NumFOCUS (GSoC)",
     "number": 8829,
