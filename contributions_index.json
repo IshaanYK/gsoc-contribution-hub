@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-31",
+    "repo": "deepset-ai/haystack",
+    "org": "AI / NLP Open Source",
+    "number": 14403,
+    "title": "DOCXToDocument drops right-to-left text inside w:dir / w:bdo",
+    "issue_url": "https://github.com/deepset-ai/haystack/issues/14403",
+    "branch": "gsoc/fix-14403-docxtodocument-drops-right-to-left-t",
+    "fork_full": "IshaanYK/haystack",
+    "compare_url": "https://github.com/deepset-ai/haystack/compare/main...IshaanYK:gsoc/fix-14403-docxtodocument-drops-right-to-left-t?expand=1",
+    "dossier_file": "dossiers/2026-12-31_deepset-ai_haystack_issue_14403.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
+    "date": "2026-12-31",
     "repo": "networkx/networkx",
     "org": "NumFOCUS (GSoC)",
     "number": 7106,
