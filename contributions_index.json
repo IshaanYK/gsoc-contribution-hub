@@ -1,5 +1,19 @@
 [
   {
+    "date": "2027-01-01",
+    "repo": "pylint-dev/pylint",
+    "org": "Python Software Foundation (GSoC)",
+    "number": 12351,
+    "title": "`superfluous-parens` (C0325) incorrectly flags necessary parentheses around comparisons before `in`",
+    "issue_url": "https://github.com/pylint-dev/pylint/issues/12351",
+    "branch": "gsoc/fix-12351-superfluous-parens-c0325-incorrectly",
+    "fork_full": "IshaanYK/pylint",
+    "compare_url": "https://github.com/pylint-dev/pylint/compare/main...IshaanYK:gsoc/fix-12351-superfluous-parens-c0325-incorrectly?expand=1",
+    "dossier_file": "dossiers/2027-01-01_pylint-dev_pylint_issue_12351.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2026-12-31",
     "repo": "deepset-ai/haystack",
     "org": "AI / NLP Open Source",
