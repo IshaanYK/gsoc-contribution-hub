@@ -1,5 +1,19 @@
 [
   {
+    "date": "2027-01-02",
+    "repo": "sympy/sympy",
+    "org": "SymPy (GSoC)",
+    "number": 32196,
+    "title": "parse_expr: tiny input 9**9**9 hangs with no exponent/size bound (downstream lcapy netlist loading)",
+    "issue_url": "https://github.com/sympy/sympy/issues/32196",
+    "branch": "gsoc/fix-32196-parse-expr-tiny-input-9-9-9-hangs-wi",
+    "fork_full": "IshaanYK/sympy",
+    "compare_url": "https://github.com/sympy/sympy/compare/master...IshaanYK:gsoc/fix-32196-parse-expr-tiny-input-9-9-9-hangs-wi?expand=1",
+    "dossier_file": "dossiers/2027-01-02_sympy_sympy_issue_32196.md",
+    "status": "Ready for Review (Tests Passed)",
+    "pr_url": ""
+  },
+  {
     "date": "2027-01-01",
     "repo": "pylint-dev/pylint",
     "org": "Python Software Foundation (GSoC)",
